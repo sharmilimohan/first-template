@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Portfolio — Responsive</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="page">
+    <header>
+      <div class="brand">
+        <img src="./assets/happy-bearded-young-man.jpg" alt="logo">
+        <div>
+          <h1>Sharmi — Frontend Dev</h1>
+          <div style="font-size:13px;color:#64748b">Madurai, India • PHP & JS</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px">
+        <nav>
+          <ul>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="themeBtn" title="Toggle theme" style="padding:8px 10px;border-radius:8px;border:1px solid #e6eef6;background:transparent">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="hero-card">
+          <h2 id="about">Hi — I'm Sharmi</h2>
+          <p>I build responsive websites and small web apps using HTML, CSS and JavaScript. I specialise in PHP full-stack workflows and love turning designs into working UI.</p>
+          <a class="cta" href="#contact">Hire / Contact</a>
+
+          <ul style="margin-top:16px;padding-left:18px;color:#475569">
+            <li>Responsive layouts (mobile-first)</li>
+            <li>CSS Grid & Flexbox</li>
+            <li>Vanilla JS for interactions</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <img src="./assets/portrait-happy-excited-man-holding-laptop-computer.png" alt="Feature image">
+        </div>
+      </div>
+
+      <section class="projects" id="projects">
+        <h2 style="margin:18px 0 10px">Selected Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="./assets/nikhil-KO4io-eCAXA-unsplash.jpg" alt="proj">
+            <h3>Portfolio Landing</h3>
+            <p>Static landing page with responsive grid and hero section.</p>
+          </article>
+
+          <article class="card">
+            <img src="./assets/the-5th-IQYR7N67dhM-unsplash.jpg" alt="proj">
+            <h3>Product Card UI</h3>
+            <p>Reusable card components and CSS hover states.</p>
+          </article>
+
+          <article class="card">
+            <img src="./assets/true-agency-9Bjog5FZ-oc-unsplash.jpg" alt="proj">
+            <h3>Contact Form</h3>
+            <p>Client-side validation with a friendly UI and toast message.</p>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <form id="contactForm">
+          <h3 style="margin-top:0">Get in touch</h3>
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="How can I help?" required></textarea>
+
+          <button type="submit">Send message</button>
+        </form>
+
+        <div style="background:var(--card);padding:18px;border-radius:12px">
+          <h3 style="margin-top:0">Contact info</h3>
+          <p style="margin:6px 0;color:#475569">Email: <strong>sharmi@example.com</strong></p>
+          <p style="margin:6px 0;color:#475569">Location: Madurai, India</p>
+          <p style="margin:6px 0;color:#475569">Available for freelance & remote work</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Sharmi — Built with HTML • CSS • JS</div>
+    </footer>
+  </div>
+
+  <script src="script.js">
+    
+   
+  </script>
+</body>
+</html>
